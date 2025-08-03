@@ -1,0 +1,88 @@
+# Frames directory - contains large image files
+frames/
+
+# Data directory - contains processed data and annotations
+data/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Model files - these can be large
+*.pth
+*.pt
+*.pkl
+*.h5
+*.hdf5
+
+# Generated visualizations and outputs
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+prediction_*.jpg
+detection_*.png
+*_prediction_*.png
+quick_prediction_*.jpg
+accurate_count_*.png
+test_prediction_*.png
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Dataset files (if you add any)
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# PyTorch specific
+lightning_logs/
+
+# Matplotlib font cache
+fontList.cache
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
